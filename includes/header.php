@@ -16,15 +16,26 @@ $currentPage = $currentPage ?? '';
     <meta property="og:title" content="<?= e($pageTitle) ?>">
     <meta property="og:description" content="<?= e($pageDescription) ?>">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="https://www.travelhouse.com/assets/images/og-v3.png">
-    <meta property="og:image:alt" content="Travel House — Make the world your story.">
+    <meta property="og:image" content="https://www.travelhouse.com/assets/images/New_TH_Logo_Perfect_Square.png">
+    <meta property="og:image:alt" content="Travel House, Inc. logo">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="<?= e($pageTitle) ?>">
     <meta name="twitter:description" content="<?= e($pageDescription) ?>">
-    <meta name="twitter:image" content="https://www.travelhouse.com/assets/images/og-v3.png">
+    <meta name="twitter:image" content="https://www.travelhouse.com/assets/images/New_TH_Logo_Perfect_Square.png">
     <title><?= e($pageTitle) ?></title>
-    <link rel="icon" type="image/png" href="assets/images/Website_Browser_Favicon.png">
-    <link rel="apple-touch-icon" href="assets/images/Website_Browser_Favicon.png">
+    <link rel="icon" type="image/png" href="/assets/images/New_TH_Logo_Perfect_Square.png">
+    <link rel="apple-touch-icon" href="/assets/images/New_TH_Logo_Perfect_Square.png">
+    <?php if ($currentPage === 'home'): ?>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Travel House, Inc.",
+            "url": "https://www.travelhouse.com/",
+            "logo": "https://www.travelhouse.com/assets/images/New_TH_Logo_Perfect_Square.png"
+        }
+    </script>
+    <?php endif; ?>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
