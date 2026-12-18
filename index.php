@@ -7,6 +7,15 @@ $pageDescription = 'Go beyond the expected with personal, thoughtfully planned j
 $currentPage = 'home';
 require __DIR__ . '/includes/header.php';
 ?>
+<a class="faye-banner" href="https://www.withfaye.com/quote/offer?utm_campaign=nick.deritis&amp;utm_source=travel.house.inc&amp;utm_medium=bd-traveladvisors&amp;utm_term=glinda" target="_blank" rel="noopener noreferrer" aria-label="Get your fast Faye travel insurance quote">
+    <span class="faye-banner-brand" aria-hidden="true">Faye</span>
+    <span class="faye-banner-copy">
+        <strong>Skip the paperwork<br>and travel worry-free.</strong>
+        <span>Click here for a fast, no-hassle<br class="faye-banner-break"> Faye travel insurance quote.</span>
+    </span>
+    <span class="faye-banner-cta">Get Your Fast Quote <span aria-hidden="true">→</span></span>
+    <span class="faye-banner-plane" aria-hidden="true">✈</span>
+</a>
 <main id="main-content">
     <section class="v2-hero" data-motion-scene>
         <div class="route route-one" aria-hidden="true"><i>✦</i></div>
