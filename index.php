@@ -8,7 +8,7 @@ $currentPage = 'home';
 require __DIR__ . '/includes/header.php';
 ?>
 <a class="faye-banner" href="https://www.withfaye.com/quote/offer?utm_campaign=nick.deritis&amp;utm_source=travel.house.inc&amp;utm_medium=bd-traveladvisors&amp;utm_term=glinda" target="_blank" rel="noopener noreferrer" aria-label="Get your fast Faye travel insurance quote">
-    <span class="faye-banner-brand" aria-hidden="true">Faye</span>
+    <img class="faye-banner-brand" src="assets/images/Faye_logo.png" alt="">
     <span class="faye-banner-copy">
         <strong>Skip the paperwork<br>and travel worry-free.</strong>
         <span>Click here for a fast, no-hassle<br class="faye-banner-break"> Faye travel insurance quote.</span>
