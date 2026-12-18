@@ -731,9 +731,9 @@ h1, h2, h3 { text-wrap: balance; }
   grid-template-columns: 180px minmax(0, 1fr) auto;
   align-items: center;
   gap: clamp(20px, 5vw, 70px);
-  min-height: clamp(166px, 22.7vw, 249px);
+  min-height: clamp(116px, 15.9vw, 174px);
   margin: 8px 12px 0;
-  padding: 22px clamp(24px, 5vw, 64px);
+  padding: 15px clamp(24px, 5vw, 64px);
   overflow: hidden;
   color: white;
   background: linear-gradient(112deg, #351082, #5415c7 68%, #4010a0);
@@ -753,12 +753,12 @@ h1, h2, h3 { text-wrap: balance; }
 }
 .faye-banner::before { top: -190px; right: 20%; box-shadow: 0 0 0 36px rgba(205, 175, 255, .08), 0 0 0 37px rgba(205, 175, 255, .22); }
 .faye-banner::after { right: -125px; bottom: -240px; width: 340px; box-shadow: 0 0 0 42px rgba(205, 175, 255, .08), 0 0 0 43px rgba(205, 175, 255, .2); }
-.faye-banner-brand { font-size: clamp(3rem, 6vw, 4rem); font-weight: 500; letter-spacing: -.06em; line-height: 1; }
-.faye-banner-copy { display: grid; gap: 8px; line-height: 1.25; }
-.faye-banner-copy strong { font-size: clamp(1.05rem, 3vw, 2.1rem); font-weight: 800; }
-.faye-banner-copy > span { color: rgba(255,255,255,.78); font-size: clamp(.85rem, 2vw, 1.35rem); }
-.faye-banner-cta { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 64px; padding: 0 30px; color: #381184; background: white; border-radius: 999px; font-size: 1.2rem; font-weight: 800; white-space: nowrap; transition: transform .2s ease, box-shadow .2s ease; }
-.faye-banner-cta > span { font-size: 1.25rem; line-height: 1; }
+.faye-banner-brand { font-family: "Outfit", sans-serif; font-size: clamp(2.1rem, 4.2vw, 2.8rem); font-weight: 500; letter-spacing: -.04em; line-height: 1; }
+.faye-banner-copy { display: grid; gap: 6px; line-height: 1.25; }
+.faye-banner-copy strong { font-size: clamp(.75rem, 2.1vw, 1.47rem); font-weight: 800; }
+.faye-banner-copy > span { color: rgba(255,255,255,.78); font-size: clamp(.6rem, 1.4vw, .95rem); }
+.faye-banner-cta { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 45px; padding: 0 30px; color: #381184; background: white; border-radius: 999px; font-size: .84rem; font-weight: 800; white-space: nowrap; transition: transform .2s ease, box-shadow .2s ease; }
+.faye-banner-cta > span { font-size: .875rem; line-height: 1; }
 .faye-banner-plane { position: absolute; top: 8px; right: 32%; color: rgba(217,193,255,.65); font-size: 1.35rem; transform: rotate(-18deg); pointer-events: none; }
 .faye-banner:hover .faye-banner-cta { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(24,7,67,.25); }
 .faye-banner:focus-visible { outline: 3px solid #ffc95e; outline-offset: -5px; }
@@ -833,11 +833,12 @@ h1, h2, h3 { text-wrap: balance; }
   .v2-stamp { top: 28%; right: 20%; }
 }
 @media (max-width: 680px) {
-  .faye-banner { grid-template-columns: 88px minmax(0, 1fr); gap: 14px; min-height: 0; margin: 8px 8px 0; padding: 18px 16px; border-radius: 16px; }
-  .faye-banner-brand { font-size: 2.35rem; }
-  .faye-banner-copy strong { font-size: 1rem; }
-  .faye-banner-copy > span { font-size: .8rem; }
-  .faye-banner-cta { grid-column: 1 / -1; justify-self: center; min-height: 42px; font-size: .85rem; }
+  .faye-banner { grid-template-columns: 88px minmax(0, 1fr); gap: 10px; min-height: 0; margin: 8px 8px 0; padding: 12px 16px; border-radius: 16px; }
+  .faye-banner-brand { font-size: 1.65rem; }
+  .faye-banner-copy { gap: 4px; }
+  .faye-banner-copy strong { font-size: .8rem; }
+  .faye-banner-copy > span { font-size: .7rem; }
+  .faye-banner-cta { grid-column: 1 / -1; justify-self: center; min-height: 30px; font-size: .6rem; }
   .faye-banner-plane { right: 12%; }
   .v2.v3 .v2-hero { min-height: 1050px; }
   .v2.v3 .v2-hero-copy { width: 100%; padding-top: 135px; }
